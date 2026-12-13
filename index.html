@@ -755,6 +755,14 @@
                     console.error('Error loading saved layout', e);
                 }
             }
+
+            // Keep DOOM: REBORN visible in All Games even if an older saved
+            // browser layout does not include this newly added game.
+            const doomRebornCard = document.querySelector('[data-id="doom-reborn"]');
+            if (doomRebornCard && doomRebornCard.parentElement !== normalGrid) {
+                normalGrid.appendChild(doomRebornCard);
+            }
+
             updateButtonIcons();
         });
 
