@@ -441,7 +441,7 @@
         <!-- Normal Section -->
         <div class="section-header">📂 All Games <span class="count-badge" id="normalCount">[0]</span></div>
         <ul class="game-grid" id="normalGrid">
-            <li class="game-card" data-id="doom-reborn" data-category="arcade"><a href="https://bazzarn123-coder.github.io/doom-reborn/" target="_blank" rel="noopener noreferrer" class="game-link"><span class="icon">💀</span><span class="game-title">DOOM: REBORN</span><span class="badge">Play</span></a><div class="card-controls"><button class="move-section-btn" title="Move to Favorites">⭐</button><div class="arrows-group"><button class="arrow-btn up-btn" title="Move Up">▲</button><button class="arrow-btn down-btn" title="Move Down">▼</button></div></div></li>
+            <li class="game-card" data-id="doom-reborn" data-category="arcade"><a href="https://bazzarn123-coder.github.io/doom-reborn/" target="_blank" class="game-link"><span class="icon">💀</span><span class="game-title">DOOM: REBORN</span><span class="badge">Play</span></a><div class="card-controls"><button class="move-section-btn" title="Move to Favorites">⭐</button><div class="arrows-group"><button class="arrow-btn up-btn" title="Move Up">▲</button><button class="arrow-btn down-btn" title="Move Down">▼</button></div></div></li>
             <li class="game-card" data-id="cloud-hopper" data-category="arcade"><a href="https://bazzarn123-coder.github.io/Cloud-Hopper/" target="_blank" class="game-link"><span class="icon">☁️</span><span class="game-title">Cloud Hopper</span><span class="badge">Play</span></a><div class="card-controls"><button class="move-section-btn" title="Move to Favorites">⭐</button><div class="arrows-group"><button class="arrow-btn up-btn" title="Move Up">▲</button><button class="arrow-btn down-btn" title="Move Down">▼</button></div></div></li>
             <li class="game-card" data-id="neon-blox" data-category="puzzle"><a href="https://bazzarn123-coder.github.io/Neon-blox/" target="_blank" class="game-link"><span class="icon">🟦</span><span class="game-title">Neon Blox</span><span class="badge">Play</span></a><div class="card-controls"><button class="move-section-btn" title="Move to Favorites">⭐</button><div class="arrows-group"><button class="arrow-btn up-btn" title="Move Up">▲</button><button class="arrow-btn down-btn" title="Move Down">▼</button></div></div></li>
             <li class="game-card" data-id="bazzarns-sudoku" data-category="puzzle"><a href="https://bazzarn123-coder.github.io/Bazzarns-sudoku/" target="_blank" class="game-link"><span class="icon">🔢</span><span class="game-title">Bazzarn's Sudoku</span><span class="badge">Play</span></a><div class="card-controls"><button class="move-section-btn" title="Move to Favorites">⭐</button><div class="arrows-group"><button class="arrow-btn up-btn" title="Move Up">▲</button><button class="arrow-btn down-btn" title="Move Down">▼</button></div></div></li>
@@ -756,12 +756,6 @@
                 }
             }
 
-            // Keep DOOM: REBORN visible in All Games even if an older saved
-            // browser layout does not include this newly added game.
-            const doomRebornCard = document.querySelector('[data-id="doom-reborn"]');
-            if (doomRebornCard && doomRebornCard.parentElement !== normalGrid) {
-                normalGrid.appendChild(doomRebornCard);
-            }
 
             updateButtonIcons();
         });
